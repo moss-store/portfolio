@@ -33,8 +33,10 @@ const CONTACT = {
 
 ## Публикация
 
-Сайт статический: подойдёт GitHub Pages, Netlify или Vercel.
-При публикации на GitHub Pages можно сделать отдельный репозиторий, например `portfolio`.
+Живой сайт: <https://moss-store.github.io/portfolio/>
+Репозиторий: <https://github.com/moss-store/portfolio>
+
+Сайт статический: подойдёт GitHub Pages, Netlify или Vercel. Обновление — коммит в `main`, Pages пересобирает автоматически.
 
 ## Что заменить
 
