@@ -14,15 +14,14 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 ## Telegram
 
-Ссылка на канал пока не указана. Когда будет готова — откройте `app.js` и заполните:
+Ссылка на Telegram уже подключена: <https://t.me/justnormallyc>.
+При необходимости её можно поменять в `app.js`:
 
 ```js
 const CONTACT = {
-  telegram: "https://t.me/ваш_канал",
+  telegram: "https://t.me/justnormallyc",
 };
 ```
-
-Кнопка «Написать в Telegram» сразу начнёт вести на канал, а подпись под ней поменяется.
 
 ## Что внутри
 
