@@ -4,7 +4,7 @@
   /* Контакт: вставьте ссылку на Telegram-канал, когда будет готова.
      Например: telegram: "https://t.me/matvey_web" */
   const CONTACT = {
-    telegram: "",
+    telegram: "https://t.me/justnormallyc",
   };
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
